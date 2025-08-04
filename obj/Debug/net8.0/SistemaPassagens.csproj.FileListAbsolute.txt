@@ -1,0 +1,14 @@
+C:\Users\MOISÉS\Desktop\SistemaPassagens\obj\Debug\net8.0\SistemaPassagens.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\MOISÉS\Desktop\SistemaPassagens\obj\Debug\net8.0\SistemaPassagens.AssemblyInfoInputs.cache
+C:\Users\MOISÉS\Desktop\SistemaPassagens\obj\Debug\net8.0\SistemaPassagens.AssemblyInfo.cs
+C:\Users\MOISÉS\Desktop\SistemaPassagens\obj\Debug\net8.0\SistemaPassagens.csproj.CoreCompileInputs.cache
+C:\Users\MOISÉS\Desktop\SistemaPassagens\bin\Debug\net8.0\SistemaPassagens.exe
+C:\Users\MOISÉS\Desktop\SistemaPassagens\bin\Debug\net8.0\SistemaPassagens.deps.json
+C:\Users\MOISÉS\Desktop\SistemaPassagens\bin\Debug\net8.0\SistemaPassagens.runtimeconfig.json
+C:\Users\MOISÉS\Desktop\SistemaPassagens\bin\Debug\net8.0\SistemaPassagens.dll
+C:\Users\MOISÉS\Desktop\SistemaPassagens\bin\Debug\net8.0\SistemaPassagens.pdb
+C:\Users\MOISÉS\Desktop\SistemaPassagens\obj\Debug\net8.0\SistemaPassagens.dll
+C:\Users\MOISÉS\Desktop\SistemaPassagens\obj\Debug\net8.0\refint\SistemaPassagens.dll
+C:\Users\MOISÉS\Desktop\SistemaPassagens\obj\Debug\net8.0\SistemaPassagens.pdb
+C:\Users\MOISÉS\Desktop\SistemaPassagens\obj\Debug\net8.0\SistemaPassagens.genruntimeconfig.cache
+C:\Users\MOISÉS\Desktop\SistemaPassagens\obj\Debug\net8.0\ref\SistemaPassagens.dll
